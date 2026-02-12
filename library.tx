@@ -1,0 +1,11 @@
+Library for ESP32
+#include <SPI.h>
+#include <TFT_eSPI.h>
+#include <XPT2046_Touchscreen.h>
+#include <WiFi.h>
+#include <HTTPClient.h>
+#include <ArduinoJson.h>
+#include <TJpg_Decoder.h>
+
+Library for Pzem-004t
+#include <PZEM004Tv30.h>
